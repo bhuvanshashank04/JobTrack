@@ -4,6 +4,12 @@
 
 JobTrack is a Django-based web application that helps job seekers record their job applications, schedule interviews and follow their progress from one dashboard.
 
+## 🌐 Live Demo
+
+https://jobtrack-mbdd.onrender.com/
+
+The demo runs on a free plan, so the first load can take about a minute.
+
 ## Features
 
 - Register, log in, change password and edit profile with a profile picture
